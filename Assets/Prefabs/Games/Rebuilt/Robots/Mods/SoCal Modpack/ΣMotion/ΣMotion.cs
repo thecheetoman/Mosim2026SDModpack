@@ -126,12 +126,10 @@ public class ΣMotion : RebuiltTurretRobot
             _targetIntakeAngle = intakeAngle; // 0 = out
             _intakeDeployed = true;
         }
-
-        float direction = RobotSpecial.IsPressed() ? -1f : 1f;
-
+        
         if (_intakeDeployed && IntakeAction)
         {
-            intakeRollers.SetRpm(intakeRpm * direction);
+            intakeRollers.SetRpm(intakeRpm);
         }
         else
         {

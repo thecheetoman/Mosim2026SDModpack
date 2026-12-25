@@ -1371,7 +1371,7 @@ HingeJoint:
   m_ConnectedAnchor: {x: 0, y: 0, z: 0}
   m_UseSpring: 1
   m_Spring:
-    spring: 15
+    spring: 20
     damper: 0
     targetPosition: 120
   m_UseMotor: 0
@@ -50796,7 +50796,7 @@ MonoBehaviour:
       EnableOnVanity: []
   RSLSettings:
     RSLMesh: {fileID: 7114371494170999253}
-    materialIndex: 1
+    materialIndex: 0
     rslOnMaterial: {fileID: 2100000, guid: 6b48c95ad26804965b2c2e28986318b0, type: 2}
     rslOffMaterial: {fileID: 2100000, guid: 7dd1ef02e8d06406cb4ba7cfb20dd783, type: 2}
   RobotAngle: {x: 0, y: 0, z: 0}
